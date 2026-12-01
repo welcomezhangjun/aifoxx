@@ -52667,5 +52667,15 @@
     "industries": [
       "Software"
     ]
+  },
+  {
+    "name": "The AI Tools",
+    "category": "Productivity",
+    "subcategory": "AI Tools Directory",
+    "description": "A curated directory for discovering and comparing AI products and adjacent creative software by category, use case, pricing model, and limitations.",
+    "url": "https://theai.tools/",
+    "tags": ["AI tools directory", "software discovery", "AI products", "productivity"],
+    "pricing": "Freemium",
+    "featured": false
   }
 ]
